@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Duckest Tales - Official Community</title>
+  <style>
+    /* Reset & font */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: radial-gradient(circle at top, #0b1117, #05080b);
+      color: #fefefe;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    header {
+      margin-bottom: 60px;
+      animation: fadeIn 1s ease;
+    }
+
+    h1 {
+      font-size: 3rem;
+      color: #ffcc00;
+      text-shadow: 0 0 20px rgba(255, 204, 0, 0.5);
+      animation: glow 2s infinite alternate;
+    }
+
+    @keyframes glow {
+      from { text-shadow: 0 0 10px #ffcc00; }
+      to { text-shadow: 0 0 25px #ffe866; }
+    }
+
+    p {
+      font-size: 1.1rem;
+      max-width: 700px;
+      margin: 20px auto;
+      line-height: 1.6;
+      color: #cfd6e0;
+    }
+
+    section {
+      margin: 60px 0;
+      width: 100%;
+      max-width: 800px;
+    }
+
+    .btn {
+      display: inline-block;
+      background-color: #00d9ff;
+      color: #0b1117;
+      padding: 14px 30px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+      margin-top: 20px;
+    }
+
+    .btn:hover {
+      background-color: #00a3c4;
+      transform: scale(1.05);
+    }
+
+    footer {
+      margin-top: 80px;
+      font-size: 0.9rem;
+      color: #777;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .hero-duck {
+      width: 120px;
+      filter: drop-shadow(0 0 10px rgba(255, 204, 0, 0.7));
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Duckest Tales</h1>
+    <p><em>“Three heroes. One Boss. Infinite Ducks to save.”</em></p>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/3/32/Cartoon_duck_01.svg" alt="Duck Logo" class="hero-duck">
+  </header>
+
+  <section id="about">
+    <h2>About the Game</h2>
+    <p>
+      *Duckest Tales* is a cooperative board game where three brave players join forces to face a mighty Boss and rescue their feathered friends.
+      Every move counts — strategy, teamwork and a bit of luck decide the fate of the flock!
+      Each Boss brings a new challenge, so no two games are ever the same.
+    </p>
+  </section>
+
+  <section id="community">
+    <h2>Join the Community</h2>
+    <p>
+      Become part of the Duckest family!  
+      Share your victories, your funniest defeats, and your favorite strategies.
+    </p>
+    <a href="#" class="btn">Join Now</a>
+  </section>
+
+  <footer>
+    © 2025 Duckest Tales • Designed by Francesco & Team
+  </footer>
+
+</body>
+</html>
